@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Жаилганова Ботагоз — Диссертация</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="container">
+      <div class="nav-brand">Жаилганова Б.Б.</div>
+      <ul class="nav-links">
+        <li><a href="#goals">Цели</a></li>
+        <li><a href="#literature">Литература</a></li>
+        <li><a href="#chapters">Диссертация</a></li>
+        <li><a href="#about">Об авторе</a></li>
+        <li><a href="#contact">Контакты</a></li>
+        <li><a href="#forum" class="nav-forum">Форум</a></li>
+      </ul>
+      <button class="nav-search-btn" onclick="toggleSearch()" aria-label="Поиск">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+        </svg>
+      </button>
+    </div>
+  </nav>
+
+
+    <div class="search-bar" id="searchBar">
+    <div class="container">
+      <div class="search-inner">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="2" stroke-linecap="round"
+             class="search-icon">
+          <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+        </svg>
+        <input
+          type="text"
+          id="searchInput"
+          class="search-input"
+          placeholder="Поиск по сайту..."
+          oninput="doSearch(this.value)"
+          autocomplete="off"
+        >
+        <button class="search-clear" onclick="clearSearch()" aria-label="Закрыть">✕</button>
+      </div>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+
+  <!-- ══════════════════════════════════
+       ШАПКА / HERO
+       Фон: Картинка_1 из папки 1/
+       Замените src у <img> когда добавите фото
+  ══════════════════════════════════ -->
+  <section class="hero" id="hero">
+
+    <div class="hero-left">
+      <span class="hero-tag">Диссертация</span>
+
+      <h1 class="hero-title">
+        Эффективность десорбции<br>
+        ионов <em>Co²⁺</em> и <em>Ni²⁺</em>
+      </h1>
+
+      <p class="hero-formula">Co²⁺ + Ni²⁺ → сорбент → десорбция</p>
+
+      <div class="hero-sep"></div>
+
+      <p class="hero-author-name">Жаилганова Ботагоз Балтабаевна</p>
+      <p class="hero-author-role">Учитель химии &middot; Стаж&nbsp;27&nbsp;лет</p>
+    </div>
+
+    <div class="hero-right">
+      <div class="hero-card reveal">
+        <p class="hero-card-label">О диссертации</p>
+        <h3>Оптимальные условия извлечения стратегических металлов</h3>
+        <p>
+          Никель и кобальт применяются в литий-ионных аккумуляторах,
+          промышленных сплавах и катализаторах. Данная работа направлена
+          на разработку эффективных и экологически чистых методов их
+          извлечения и регенерации.
+        </p>
+        <a href="#goals" class="btn btn-teal">Читать подробнее</a>
+      </div>
+    </div>
+
+  </section>
+
+  <hr class="divider">
+
+
+  <!-- ══════════════════════════════════
+       ЦЕЛИ, ЗАДАЧИ, АКТУАЛЬНОСТЬ
+  ══════════════════════════════════ -->
+  <section class="goals-section" id="goals">
+    <div class="container">
+
+      <span class="eyebrow reveal">02 — Исследование</span>
+      <h2 class="section-title reveal">
+        Цели, задачи<br>и <em>актуальность</em>
+      </h2>
+
+      <div class="tabs-nav reveal">
+        <button class="tab-btn active" onclick="switchTab(this, 'tab-goal')">Цель</button>
+        <button class="tab-btn"        onclick="switchTab(this, 'tab-tasks')">Задачи</button>
+        <button class="tab-btn"        onclick="switchTab(this, 'tab-rel')">Актуальность</button>
+      </div>
+
+      <!-- Цель -->
+      <div id="tab-goal" class="tab-content active">
+        <div class="goal-block">
+          <p>
+            Определить <strong>оптимальные условия для десорбции</strong> никеля
+            и кобальта с сорбента, обеспечивающие максимальный выход металлов
+            и возможность регенерации сорбционного материала для повторного
+            использования.
+          </p>
+        </div>
+      </div>
+
+      <!-- Задачи -->
+      <div id="tab-tasks" class="tab-content">
+        <ul class="tasks-list">
+          <li class="task-item">
+            <span class="task-num">01</span>
+            <span class="task-text">
+              Анализ существующих методов десорбции ионов Co²⁺ и Ni²⁺
+              с различных типов сорбентов
+            </span>
+          </li>
+          <li class="task-item">
+            <span class="task-num">02</span>
+            <span class="task-text">
+              Экспериментальное исследование влияния pH, температуры,
+              концентрации элюента и времени контакта на эффективность
+              десорбции
+            </span>
+          </li>
+          <li class="task-item">
+            <span class="task-num">03</span>
+            <span class="task-text">
+              Разработка рекомендаций для повышения эффективности
+              десорбции и регенерации сорбента с целью его повторного
+              использования
+            </span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Актуальность -->
+      <div id="tab-rel" class="tab-content">
+        <div class="relevance-grid">
+          <div class="rel-card">
+            <div class="icon">⚡</div>
+            <h4>Экономика</h4>
+            <p>
+              Извлечение Co и Ni из промышленных стоков и электронного
+              лома снижает себестоимость благодаря повторному
+              использованию дорогостоящего сорбента.
+            </p>
+          </div>
+          <div class="rel-card">
+            <div class="icon">🌿</div>
+            <h4>Экология</h4>
+            <p>
+              Уменьшение объёмов токсичных сточных вод, снижение
+              загрязнения среды, разработка устойчивых экологически
+              чистых технологий переработки отходов.
+            </p>
+          </div>
+          <div class="rel-card">
+            <div class="icon">🔬</div>
+            <h4>Технологии</h4>
+            <p>
+              Регенерация сорбента восстанавливает его сорбционную
+              способность и повышает концентрацию металлов в элюате,
+              увеличивая эффективность процесса.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <hr class="divider">
+
+
+  <!-- ══════════════════════════════════
+       ЛИТЕРАТУРА И АНАЛОГИ
+       Материалы: папка 4/
+  ══════════════════════════════════ -->
+  <section class="lit-section" id="literature">
+    <div class="container">
+
+      <span class="eyebrow reveal">03 — Научная база</span>
+      <h2 class="section-title reveal">
+        Обзор литературы<br>и <em>аналоги</em>
+      </h2>
+
+      <div class="lit-grid">
+
+        <div class="lit-card reveal">
+          <span class="lit-tag">Аналог 1 · PubMed</span>
+          <h3>
+            &ldquo;Adsorption and desorption of nickel(II) ions from aqueous
+            solution by a lignocellulose/montmorillonite nanocomposite&rdquo;
+          </h3>
+          <p class="lit-authors">Xiaotao Zhang, Ximing Wang et al.</p>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/25647398/"
+             class="lit-link" target="_blank" rel="noopener">
+            ↗ Открыть источник
+          </a>
+        </div>
+
+        <div class="lit-card reveal">
+          <span class="lit-tag">Аналог 2 · Диссертация</span>
+          <h3>
+            &ldquo;Извлечение никеля из производственных растворов
+            с использованием углеродных сорбентов&rdquo;
+          </h3>
+          <p class="lit-authors">Диссертационная работа</p>
+          <a href="https://www.dissercat.com/content/izvlechenie-nikelya-iz-proizvodstvennykh-rastvorov-s-ispolzovaniem-uglerodnykh-sorbentov"
+             class="lit-link" target="_blank" rel="noopener">
+            ↗ Открыть источник
+          </a>
+        </div>
+
+        <div class="lit-card reveal">
+          <span class="lit-tag">Статья · PDF · 2025</span>
+          <h3>&ldquo;Recovery of strategic metals (cobalt, nickel)&rdquo;</h3>
+          <p class="lit-authors">Научная статья</p>
+          <!-- Замените href на путь к PDF из папки 4/ -->
+          <a href="media/Recovery of strategic metals (cobalt, nickel).pdf"
+             class="lit-link" target="_blank" rel="noopener">
+            ↗ Открыть PDF
+          </a>
+        </div>
+
+        <div class="lit-card reveal">
+          <span class="lit-tag">Исследование · PDF · 2021</span>
+          <h3>&ldquo;Selection of sorption materials for the extraction of nickel and cobalt from the ore of the Gornostaevskoye deposit&rdquo;</h3>
+          <p class="lit-authors">Научное исследование</p>
+          <!-- Замените href на путь к PDF из папки 4/ -->
+          <a href="media/1180-Article Text-4073-1-10-20211007.pdf"
+             class="lit-link" target="_blank" rel="noopener">
+            ↗ Открыть PDF
+          </a>
+        </div>
+
+        <div class="lit-card reveal">
+          <span class="lit-tag">Обзор литературы</span>
+          <h3>Обзор источников по сорбции и десорбции Co²⁺ и Ni²⁺</h3>
+          <p class="lit-authors">Составлен автором</p>
+          <a href="media/Обзор литературы.docx"
+             class="lit-link" target="_blank" rel="noopener">
+            ↗ Скачать Word документ
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+
+  <!-- ══════════════════════════════════
+       ГЛАВЫ ДИССЕРТАЦИИ
+       Теория: папка 3/
+       Эксперимент: папка 5/ + видео
+  ══════════════════════════════════ -->
+  <section class="chapters-section" id="chapters">
+    <div class="container">
+
+      <span class="eyebrow reveal">04 — Диссертация</span>
+      <h2 class="section-title reveal">
+        Главы<br><em>исследования</em>
+      </h2>
+
+      <div class="tabs-nav reveal">
+        <button class="tab-btn active" onclick="switchTab(this, 'ch-a')">A) Теоретическая</button>
+        <button class="tab-btn"        onclick="switchTab(this, 'ch-b')">B) Экспериментальная</button>
+        <button class="tab-btn"        onclick="switchTab(this, 'ch-c')">C) Анализ данных</button>
+      </div>
+
+      <!-- Теоретическая часть -->
+      <div id="ch-a" class="tab-content active">
+        <div class="chapter-body">
+          <div>
+            <p class="chapter-lead">
+              Исследование одновременной десорбции Ni²⁺ и Co²⁺
+              с различных типов сорбентов
+            </p>
+            <p class="chapter-text">
+              Работа направлена на выявление конкурентных механизмов
+              десорбции и установление влияния состава десорбента на
+              селективность процессов. Исследуются условия,
+              обеспечивающие максимальный выход обоих металлов
+              в зависимости от химической природы и структуры сорбента.
+            </p>
+            <div class="tags-wrap">
+              <span class="tag">Цеолит</span>
+              <span class="tag">Ионообменная смола</span>
+              <span class="tag">Активированный уголь</span>
+              <span class="tag">Хелатные группы</span>
+            </div>
+          </div>
+          <div class="params-grid">
+            <div class="param-card">
+              <strong>Структура</strong>
+              <span>Пористость, площадь поверхности</span>
+            </div>
+            <div class="param-card">
+              <strong>Хим. природа</strong>
+              <span>Ионный обмен, модификаторы</span>
+            </div>
+            <div class="param-card">
+              <strong>Насыщение</strong>
+              <span>Степень насыщения металлами</span>
+            </div>
+            <div class="param-card">
+              <strong>Селективность</strong>
+              <span>Конкурентные механизмы</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Экспериментальная часть -->
+      <div id="ch-b" class="tab-content">
+        <div class="chapter-body">
+          <div>
+            <p class="chapter-lead">
+              Статические и динамические эксперименты
+              с варьированием ключевых параметров
+            </p>
+            <p class="chapter-text">
+              Методики исследования включают эксперименты с варьированием
+              pH, температуры, времени контакта и состава элюентов.
+              Рассчитываются кинетические и термодинамические параметры
+              для определения условий селективного извлечения Co²⁺ и Ni²⁺.
+            </p>
+          </div>
+          <div>
+            <div class="params-grid">
+              <div class="param-card">
+                <strong>pH</strong>
+                <span>Кислотность среды</span>
+              </div>
+              <div class="param-card">
+                <strong>Температура</strong>
+                <span>Термодинамические условия</span>
+              </div>
+              <div class="param-card">
+                <strong>Время</strong>
+                <span>Кинетика процесса</span>
+              </div>
+              <div class="param-card">
+                <strong>Элюенты</strong>
+                <span>Состав и концентрация</span>
+              </div>
+            </div>
+            <!-- Видео из папки 5/ — замените src на путь к файлу -->
+            <video controls poster="media/6/Химия_3.jpg" width="100%" style="border-radius: 8px; margin-top: 24px; display: block;">
+                <source src="media/5/Видеоресурс 1_Transition Metals - Extracting Nickel from Batteries.mp4" type="video/mp4">
+                Ваш браузер не поддерживает видео.
+            </video>
+          </div>
+        </div>
+      </div>
+
+      <!-- Анализ данных -->
+      <div id="ch-c" class="tab-content">
+        <p class="chapter-lead" style="max-width:680px;">
+          Анализ экспериментальных данных и разработка рекомендаций
+        </p>
+        <p class="chapter-text" style="max-width:680px; margin-top:16px;">
+          На основе полученных данных рассчитываются кинетические
+          и термодинамические параметры. Определяются оптимальные условия
+          для максимального выхода Co²⁺ и Ni²⁺ при одновременном снижении
+          затрат и нагрузки на окружающую среду.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <hr class="divider">
+
+
+  <!-- ══════════════════════════════════
+       ОБ АВТОРЕ
+       Фото: IMG_2594.jpeg из папки 6/
+       Фоны: Химия_1/2/3 из папки 6/
+  ══════════════════════════════════ -->
+  <section class="about-section" id="about">
+    <div class="container">
+
+      <div class="about-layout">
+
+        <div class="about-photo reveal">
+            <img src="media/изображение.jpg" alt="Жаилганова Ботагоз Балтабаевна">
+          👩‍🔬
+          <span class="about-photo-caption">Фото автора</span>
+        </div>
+
+        <div>
+          <span class="eyebrow about-eyebrow reveal">05 — Об авторе</span>
+
+          <h2 class="about-name reveal">
+            Жаилганова<br>Ботагоз Балтабаевна
+          </h2>
+
+          <p class="about-role reveal">Учитель химии</p>
+
+          <div class="about-stats reveal">
+            <div>
+              <div class="stat-num">27</div>
+              <div class="stat-lbl">лет стажа</div>
+            </div>
+            <div>
+              <div class="stat-num" style="font-size:38px; padding-top:12px;">Co&nbsp;Ni</div>
+              <div class="stat-lbl">специализация</div>
+            </div>
+          </div>
+
+          <p class="about-desc reveal">
+            Опытный педагог и исследователь в области химии.
+            Диссертационная работа посвящена актуальной проблеме
+            извлечения стратегически важных металлов — кобальта
+            и никеля — из промышленных растворов с применением
+            методов сорбции и десорбции.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+
+  <!-- ══════════════════════════════════
+       КОНТАКТЫ
+  ══════════════════════════════════ -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+
+      <span class="eyebrow reveal">06 — Контакты</span>
+      <h2 class="section-title reveal">
+        Свяжитесь<br>с <em>автором</em>
+      </h2>
+
+      <div class="contact-layout">
+
+        <div class="reveal">
+          <p class="contact-desc">
+            Если у вас есть вопросы по исследованию или вы хотите
+            обсудить сотрудничество — напишите мне.
+          </p>
+          <!-- Замените на реальные контактные данные -->
+          <div class="contact-item">
+            <span class="contact-icon">✉</span>
+            Zhailganova_B@kst.nis.edu.kz
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">🏫</span>
+            Кафедра химии НИШ ЕМН г. Костанай
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">📍</span>
+            Костанай, Казахстан
+          </div>
+        </div>
+
+        <form action="https://formspree.io/f/xkoqawpj" method="POST" onsubmit="handleForm(event)">
+          <div class="form-group">
+            <label for="name">Ваше имя</label>
+            <input id="name" name="name" type="text" placeholder="Введите имя" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="email@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Сообщение</label>
+            <textarea id="message" name="message" placeholder="Ваш вопрос или предложение..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-teal">Отправить</button>
+      </form>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════
+       ФОРУМ
+  ══════════════════════════════════ -->
+  <section class="forum-section" id="forum">
+    <div class="container">
+
+      <span class="eyebrow reveal">07 — Форум</span>
+      <h2 class="section-title reveal">
+        Обсуждение<br><em>и вопросы</em>
+      </h2>
+      <p class="forum-desc reveal">
+        Здесь можно задать вопрос по исследованию, оставить комментарий
+        или поделиться мнением. Для участия необходим аккаунт GitHub.
+      </p>
+
+      <!--
+        ════════════════════════════════════════
+        КАК ПОДКЛЮЧИТЬ ФОРУМ (Giscus — бесплатно):
+
+        1. Зайди на https://giscus.app
+        2. Введи название GitHub-репозитория (например: username/repo)
+        3. Включи Discussions в репо:
+           Settings → Features → Discussions ✓
+        4. Выбери маппинг: "pathname"
+        5. Нажми — получишь готовый <script> тег
+        6. Вставь его ВМЕСТО блока .forum-placeholder ниже
+        ════════════════════════════════════════
+      -->
+
+      <div class="forum-placeholder reveal">
+        <div class="forum-placeholder-icon">💬</div>
+        <p class="forum-placeholder-title">Форум подключается через Giscus</p>
+        <p class="forum-placeholder-text">
+          Зайдите на
+          <a href="https://giscus.app" target="_blank" rel="noopener">giscus.app</a>,
+          настройте репозиторий и вставьте полученный
+          <code>&lt;script&gt;</code> вместо этого блока.
+        </p>
+        <a href="https://giscus.app" target="_blank" rel="noopener" class="btn btn-teal">
+          Настроить форум →
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+    <hr class="divider">
+
+  <!-- ══════════════════════════════════
+       FOOTER
+  ══════════════════════════════════ -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <div class="footer-brand">Жаилганова Ботагоз Балтабаевна</div>
+          <div class="footer-copy">&copy; 2026 &middot; Диссертация</div>
+        </div>
+        <div class="footer-right">
+          Эффективность десорбции ионов Co²⁺ и Ni²⁺
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ══════════════════════════════════
+       JAVASCRIPT
+  ══════════════════════════════════ -->
+  <script>
+    /* ── Вкладки ── */
+    function switchTab(btn, tabId) {
+      const section = btn.closest('section');
+      section.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      section.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById(tabId).classList.add('active');
+    }
+
+    /* ── Scroll reveal ── */
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          observer.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    /* ── Форма ── */
+    async function handleForm(e) {
+      e.preventDefault();
+      const form = e.target;
+      const data = new FormData(form);
+
+      const res = await fetch(form.action, {
+        method: 'POST',
+        body: data,
+        headers: { 'Accept': 'application/json' }
+      });
+
+      if (res.ok) {
+        alert('Сообщение отправлено! Спасибо за обращение.');
+        form.reset();
+      } else {
+        alert('Ошибка при отправке. Попробуйте ещё раз.');
+      }
+    }
+
+    function toggleSearch() {
+      const bar = document.getElementById('searchBar');
+      const input = document.getElementById('searchInput');
+      const isOpen = bar.classList.toggle('open');
+      if (isOpen) {
+        input.focus();
+      } else {
+        clearSearch();
+      }
+    }
+
+    function clearSearch() {
+      const bar = document.getElementById('searchBar');
+      const input = document.getElementById('searchInput');
+      const results = document.getElementById('searchResults');
+      bar.classList.remove('open');
+      input.value = '';
+      results.innerHTML = '';
+      // Убрать подсветку
+      document.querySelectorAll('.search-highlight').forEach(el => {
+        el.replaceWith(document.createTextNode(el.textContent));
+      });
+    }
+
+    // Закрыть по Escape
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') clearSearch();
+    });
+
+    // Индекс: собираем все текстовые блоки страницы
+    function buildIndex() {
+      const SKIP = ['SCRIPT','STYLE','NAV','FOOTER'];
+      const blocks = [];
+
+      document.querySelectorAll(
+        'h1, h2, h3, h4, p, li, .tag, .sorbent-tag, .param-card, .hero-formula'
+      ).forEach(el => {
+        if (SKIP.includes(el.closest('nav, footer, script, style')?.tagName)) return;
+        const text = el.textContent.trim();
+        if (text.length < 4) return;
+
+        // Найти ближайший раздел
+        const section = el.closest('section');
+        const sectionTitle = section
+          ? (section.querySelector('h2')?.textContent.trim() || '')
+          : '';
+        const sectionId = section?.id || '';
+
+        blocks.push({ el, text, sectionTitle, sectionId });
+      });
+
+      return blocks;
+    }
+
+    let searchIndex = null;
+
+    function doSearch(query) {
+      const results = document.getElementById('searchResults');
+      query = query.trim();
+
+      if (query.length < 2) {
+        results.innerHTML = '';
+        return;
+      }
+
+      if (!searchIndex) searchIndex = buildIndex();
+
+      const q = query.toLowerCase();
+      const matches = searchIndex.filter(b => b.text.toLowerCase().includes(q));
+
+      if (matches.length === 0) {
+        results.innerHTML = `<p class="search-empty">По запросу «${query}» ничего не найдено</p>`;
+        return;
+      }
+
+      // Дедупликация по секциям — максимум 2 результата из одной
+      const seen = {};
+      const filtered = matches.filter(b => {
+        const key = b.sectionId || 'root';
+        seen[key] = (seen[key] || 0) + 1;
+        return seen[key] <= 2;
+      }).slice(0, 8);
+
+      results.innerHTML = filtered.map(b => {
+        const snippet = highlight(truncate(b.text, 120), query);
+        const label = b.sectionTitle
+          ? `<span class="res-section">${b.sectionTitle}</span>`
+          : '';
+        const href = b.sectionId ? `#${b.sectionId}` : '#';
+        return `
+          <a class="search-result-item" href="${href}" onclick="clearSearch()">
+            ${label}
+            <span class="res-text">${snippet}</span>
+          </a>`;
+      }).join('');
+    }
+
+    function truncate(text, max) {
+      return text.length > max ? text.slice(0, max) + '…' : text;
+    }
+
+    function highlight(text, query) {
+      const re = new RegExp(`(${query.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})`, 'gi');
+      return text.replace(re, '<mark>$1</mark>');
+    }
+  </script>
+
+</body>
+</html>
